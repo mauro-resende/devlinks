@@ -1,0 +1,112 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  background: url(./Arquivos/bg-mobile.jpg) no-repeat top center/cover;
+}
+
+body * {
+  font-family: "Inter", sans-serif;
+  color: white;
+}
+
+#container {
+  width: 360px;
+  margin: 56px auto 0px;
+}
+
+#profile {
+  text-align: center;
+  padding: 24px;
+}
+#profile img {
+  width: 112px;
+  height: 112px;
+  border-radius: 50%;
+  object-fit: cover;
+  object-position: top;
+}
+
+#profile p {
+  font-weight: 500;
+  line-height: 24px;
+  margin-top: 8px;
+}
+ul {
+  list-style: none;
+  padding: 0;
+}
+
+/*links*/
+ul li a {
+  display: flex;
+  align-items: flex;
+  justify-content: center;
+
+  padding: 16px 24px;
+  margin-bottom: 16px;
+
+  border: 1px solid rgba(255, 255, 255, 0.3);
+  border-radius: 8px;
+
+  text-decoration: none;
+  font-weight: 500;
+
+  transition: background 0.3s;
+}
+
+ul li a:hover {
+  background: rgba(255, 255, 255, 0.1);
+}
+#social-links {
+  display: flex;
+  justify-content: center;
+  gap: 24px;
+  margin-top: 24px;
+}
+
+#social-links a {
+  font-size: 24px;
+}
+
+footer {
+  text-align: center;
+  margin-top: 24px;
+  padding: 24px;
+}
+
+footer a {
+  text-decoration: underline;
+}
+#switch {
+  margin-top: 16px;
+}
+
+#toggle {
+  background: none;
+  border: 1px solid rgba(255, 255, 255, 0.3);
+  border-radius: 999px;
+  padding: 8px 16px;
+  cursor: pointer;
+  font-size: 16px;
+}
+
+/* Tema claro — ativa quando o body tem a classe "light" */
+body.light {
+  background: linear-gradient(135deg, #f5f0ff, #e8f4ff);
+}
+
+body.light * {
+  color: #333;
+}
+
+body.light ul li a {
+  border-color: rgba(0, 0, 0, 0.2);
+}
+
+body.light #toggle {
+  border-color: rgba(0, 0, 0, 0.2);
+}
